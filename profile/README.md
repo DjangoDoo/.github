@@ -36,7 +36,7 @@ This approach provides:
 Want to set up DjangoDoo? Follow our [Getting Started Guide](getting-started.md).  
 
 ```bash
-git clone https://github.com/MehediMK/djangodoo.git
+git clone https://github.com/DjangoDoo/djangodoo.git
 cd djangodoo
 python -m venv venv
 source venv/bin/activate  # On Windows, use venv\Scripts\activate
@@ -96,7 +96,8 @@ DjangoDoo is an **open-source project**, and we welcome contributions!
 
 📢 Have questions or feature requests? Join our **GitHub Discussions**.  
 
-🔗 **GitHub Repository:** [DjangoDoo on GitHub](https://github.com/MehediMK/djangodoo)  
+🔗 **GitHub Repository:** [DjangoDoo on GitHub](https://github.com/DjangoDoo/djangodoo.git)  
+🔗 **Read Docs:** [DjangoDoo](https://djangodoo.github.io/DjangoDoo-docs)  
 🔗 **Follow on LinkedIn:** [Project Updates](https://www.linkedin.com/in/mehedikhan-mk/)  
 🔗 **Join the Discord Community:** [DjangoDoo Discord](https://discord.gg/9amZCkFD)  
 
