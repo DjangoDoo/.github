@@ -33,7 +33,7 @@ This approach provides:
 
 ## 🚀 **Getting Started**  
 
-Want to set up DjangoDoo? Follow our [Getting Started Guide](getting-started.md).  
+Want to set up DjangoDoo? Follow our [Getting Started Guide](https://djangodoo.github.io/DjangoDoo-docs/getting-started).  
 
 ```bash
 git clone https://github.com/DjangoDoo/djangodoo.git
@@ -45,7 +45,7 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-For more details, check the **[Installation Guide](getting-started.md)**.  
+For more details, check the **[Installation Guide](https://djangodoo.github.io/DjangoDoo-docs/getting-started/#step-3-install-dependencies)**.  
 
 ---
 
@@ -75,7 +75,7 @@ Each module inside `modules/` is **self-contained**, with its own:
 📌 URLs  
 📌 API Endpoints  
 
-To learn more about **module development**, visit [Module Development](modules.md).  
+To learn more about **module development**, visit [Module Development](https://djangodoo.github.io/DjangoDoo-docs/modules/).  
 
 ---
 
@@ -88,7 +88,7 @@ DjangoDoo is an **open-source project**, and we welcome contributions!
 - Fork the repository and create a feature branch  
 - Submit a Pull Request (PR) for review  
 
-👉 Read the [Contribution Guide](contributing.md) for details.  
+👉 Read the [Contribution Guide](https://djangodoo.github.io/DjangoDoo-docs/contributing/) for details.  
 
 ---
 
